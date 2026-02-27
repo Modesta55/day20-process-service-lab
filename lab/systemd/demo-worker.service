@@ -1,0 +1,13 @@
+[Unit]
+Description=Demo Worker Service (Day 20 Lab)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/env bash /home/%u/day20-process-service-lab/lab/app/demo-worker.sh
+Restart=always
+RestartSec=2
+User=root
+
+[Install]
+WantedBy=multi-user.target
